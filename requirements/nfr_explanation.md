@@ -1,0 +1,3 @@
+The implementation focuses on the NFR by providing a small set of clear and explicit CLI commands (list-meals, show-ingredients, init-sample-data) with consistent naming and predictable behavior. Ingredient information is displayed in a well-aligned, human-readable table to make quantities and units easy to understand. Error cases (e.g. unknown meal IDs or unclear names) include actionable hints that guide the user toward the correct next command instead of failing silently
+This approach assumes that users are familiar with basic command-line usage and can execute simple commands
+A limitation is that usability is evaluated heuristically and not through user testing, with a simple implementation

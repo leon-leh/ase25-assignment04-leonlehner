@@ -1,0 +1,161 @@
+{
+  "meals": [
+    {
+      "id": "M-001",
+      "name": "Vegan Chickpea Bowl",
+      "category": "vegan",
+      "ingredients": [
+        {
+          "name": "Chickpeas",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Cucumber",
+          "quantity": 1,
+          "unit": "pc"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Tahini",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Lemon",
+          "quantity": 1,
+          "unit": "pc"
+        },
+        {
+          "name": "Olive oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "id": "M-002",
+      "name": "Quick Pasta Alfredo",
+      "category": "quick meals",
+      "ingredients": [
+        {
+          "name": "Pasta",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Cream",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "Parmesan",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 2,
+          "unit": "cloves"
+        },
+        {
+          "name": "Butter",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Black pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        }
+      ]
+    },
+    {
+      "id": "M-003",
+      "name": "Gluten-Free Veggie Stir Fry",
+      "category": "gluten-free",
+      "ingredients": [
+        {
+          "name": "Rice noodles",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Broccoli",
+          "quantity": 1,
+          "unit": "head"
+        },
+        {
+          "name": "Bell pepper",
+          "quantity": 2,
+          "unit": "pc"
+        },
+        {
+          "name": "Soy sauce",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Sesame oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "name": "Ginger",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "M004",
+      "name": "Breakfast Overnight Oats",
+      "category": "quick meals",
+      "tags": [
+        "vegetarian",
+        "quick"
+      ],
+      "ingredients": [
+        {
+          "name": "rolled oats",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "milk",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "yogurt",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "chia seeds",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "name": "banana",
+          "quantity": 2,
+          "unit": "pc"
+        },
+        {
+          "name": "honey",
+          "quantity": 1,
+          "unit": "tbsp"
+        }
+      ]
+    }
+  ]
+}
